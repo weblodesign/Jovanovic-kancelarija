@@ -52,7 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
       backToTopBtn.classList.toggle('is-visible', scrollY > 500);
     }
 
-    // Suptilan parallax na hero slici
     if (heroImg && window.innerWidth >= 1024 && scrollY < 800) {
       heroImg.style.transform = `translateY(${scrollY * 0.08}px) scale(1.04)`;
     }
@@ -104,7 +103,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const step = (now) => {
       const progress = Math.min((now - startTime) / duration, 1);
-      // Ease-out cubic
       const eased = 1 - Math.pow(1 - progress, 3);
       el.textContent = Math.floor(eased * target);
       if (progress < 1) {
@@ -207,7 +205,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
       const panel = trigger.nextElementSibling;
 
-      // Zatvori ostale stavke za čist pregled
       accordionTriggers.forEach((other) => {
         if (other !== trigger) {
           other.setAttribute('aria-expanded', 'false');

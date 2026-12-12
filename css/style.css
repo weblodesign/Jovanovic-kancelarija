@@ -4,7 +4,6 @@
    ========================================================================== */
 
 :root {
-  /* Paleta boja */
   --color-navy: #0A1F44;
   --color-navy-dark: #06142E;
   --color-navy-light: #132F63;
@@ -16,20 +15,15 @@
   --color-light-bg: #F4F4F4;
   --color-border: #E2E5EA;
 
-  /* Tipografija */
   --font-serif: 'Playfair Display', Georgia, serif;
   --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* Dimenzije i tranzicije */
   --container-max: 1240px;
   --transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
   --shadow-sm: 0 4px 16px rgba(10, 31, 68, 0.06);
   --shadow-md: 0 12px 32px rgba(10, 31, 68, 0.12);
 }
 
-/* ==========================================================================
-   RESET & OSNOVNI STILOVI
-   ========================================================================== */
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -191,7 +185,7 @@ ul {
 }
 
 /* ==========================================================================
-   0. DEMO BANNER (Sticky, Dismissible)
+   0. DEMO BANNER
    ========================================================================== */
 .demo-banner {
   position: sticky;
@@ -344,7 +338,6 @@ ul {
   color: rgba(255, 255, 255, 0.65);
 }
 
-/* Mobile Nav */
 .nav {
   position: fixed;
   top: 0;
@@ -479,7 +472,6 @@ ul {
   background-color: var(--color-gold);
 }
 
-/* Ulazna animacija hero teksta */
 .hero-animate {
   animation: heroFadeUp 0.85s ease-out forwards;
 }
@@ -1196,8 +1188,21 @@ ul {
   font-size: 0.92rem;
 }
 
-.footer__col a:hover {
+.footer__col a:hover,
+.footer__link-btn:hover {
   color: var(--color-gold);
+}
+
+.footer__link-btn {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: color var(--transition);
 }
 
 .footer__contact-line {
@@ -1324,7 +1329,6 @@ ul {
   background-color: var(--color-gold);
 }
 
-/* 14. Fixed DEMO • Portfolio badge */
 .demo-badge {
   position: fixed;
   bottom: 1.15rem;
@@ -1353,7 +1357,6 @@ ul {
   background-color: var(--color-gold);
 }
 
-/* Scroll Reveal klase */
 .reveal {
   opacity: 0;
   transform: translateY(20px);
