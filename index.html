@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Jovanović &amp; Partneri | Advokatska kancelarija (Demo Portfolio)</title>
+  <meta name="description" content="Advokatska kancelarija Jovanović & Partneri — korporativno pravo, zastupanje i pravno savetovanje. Napomena: Ovo je demo portfolio sajt.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jovanović & Partneri | Advokatska kancelarija">
+  <meta property="og:description" content="Pravna sigurnost kojoj možete verovati. Korporativno, radno, imovinsko i krivično pravo. (Demo prikaz rada)">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sr_RS">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Schema za LegalService (Demo) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Jovanović & Partneri (Demo Portfolio)",
+    "description": "Ilustrativni prikaz sajta advokatske kancelarije za portfolio dizajnera.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Kralja Milana 22, IV sprat",
+      "addressLocality": "Beograd",
+      "postalCode": "11000",
+      "addressCountry": "RS"
+    },
+    "telephone": "+381 11 555 0192",
+    "email": "kontakt@jovanovic-demo.example",
+    "openingHours": "Mo-Fr 08:30-18:00",
+    "priceRange": "$$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- 0. DEMO BANNER (Sticky, Dismissible) -->
+  <div id="demo-banner" class="demo-banner" role="region" aria-label="Obaveštenje o demo verziji sajta">
+    <div class="container demo-banner__inner">
+      <p class="demo-banner__text">
+        <span aria-hidden="true">⚠️</span> <strong>DEMO SAJT</strong> — Ovo je prikaz rada dizajnera. Nije zvanična stranica advokatske kancelarije.
+      </p>
+      <button id="close-demo-banner" class="demo-banner__close" aria-label="Zatvori obaveštenje o demo sajtu" title="Zatvori">
+        &times;
+      </button>
+    </div>
+  </div>
+
+  <!-- 1. TOP BAR -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__info">
+        <a href="tel:+381115550192" class="top-bar__item" aria-label="Telefon kancelarije">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+381 11 555 0192</span>
+        </a>
+        <a href="mailto:kontakt@jovanovic-demo.example" class="top-bar__item" aria-label="Email adresa">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span>kontakt@jovanovic-demo.example</span>
+        </a>
+      </div>
+      <div class="top-bar__hours">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Pon – Pet: 08:30 – 18:00</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY NAVIGACIJA -->
+  <header id="main-header" class="site-header">
+    <div class="container header__inner">
+      <a href="#pocetna" class="logo" aria-label="Jovanović & Partneri početna">
+        <span class="logo__main">JOVANOVIĆ <span class="logo__amp">&amp;</span> PARTNERI</span>
+        <span class="logo__sub">ADVOKATSKA KANCELARIJA</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Glavna navigacija">
+        <ul class="nav__list">
+          <li><a href="#pocetna" class="nav__link">Početna</a></li>
+          <li><a href="#o-nama" class="nav__link">O nama</a></li>
+          <li><a href="#oblasti-prava" class="nav__link">Oblasti prava</a></li>
+          <li><a href="#tim" class="nav__link">Tim</a></li>
+          <li><a href="#reference" class="nav__link">Reference</a></li>
+          <li><a href="#blog" class="nav__link">Blog</a></li>
+          <li><a href="#kontakt" class="nav__link">Kontakt</a></li>
+        </ul>
+        <button type="button" class="btn btn--gold nav__cta open-modal-btn">Zakaži konsultacije</button>
+      </nav>
+
+      <button class="hamburger" id="hamburger-btn" aria-label="Otvori meni" aria-expanded="false" aria-controls="primary-nav">
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+        <span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO SEKCIJA -->
+    <section id="pocetna" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content hero-animate">
+          <span class="eyebrow">TRADICIJA • STRATEGIJA • INTEGRITET</span>
+          <h1 class="hero__title">Pravna sigurnost kojoj možete verovati</h1>
+          <p class="hero__subtitle">
+            Pružamo strateško pravno savetovanje i zastupanje domaćim i međunarodnim kompanijama, institucijama i pojedincima sa najvišim standardima profesionalne etike i diskrecije.
+          </p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--gold open-modal-btn">Zakaži konsultacije</button>
+            <a href="#oblasti-prava" class="btn btn--outline-navy">Oblasti prava</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1100&q=80"
+              alt="Klasična arhitektura pravosudne institucije i simbol pravde"
+              class="hero__image"
+              id="hero-parallax-img"
+            >
+            <div class="hero__frame-accent" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRUST BAR -->
+    <section class="trust-bar" aria-label="Ključni pokazatelji kancelarije">
+      <div class="container">
+        <div class="trust-bar__grid">
+          <div class="trust-item reveal">
+            <div class="trust-item__number">
+              <span class="counter" data-target="25">0</span>+
+            </div>
+            <div class="trust-item__label">Godina iskustva</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-item__number">
+              <span class="counter" data-target="1500">0</span>+
+            </div>
+            <div class="trust-item__label">Rešenih predmeta</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-item__number">
+              <span class="counter" data-target="98">0</span>%
+            </div>
+            <div class="trust-item__label">Uspešnost u sporovima</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-item__number">
+              <span class="counter" data-target="50">0</span>+
+            </div>
+            <div class="trust-item__label">Korporativnih klijenata godišnje</div>
+          </div>
+        </div>
+        <p class="illustrative-note trust-bar__note">* Prikazane statističke vrednosti su ilustrativnog karaktera u sklopu demo prezentacije.</p>
+      </div>
+    </section>
+
+    <!-- 5. O NAMA -->
+    <section id="o-nama" class="section about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80"
+            alt="Moderna sala za sastanke advokatske kancelarije"
+            loading="lazy"
+            class="about__image"
+          >
+        </div>
+        <div class="about__content reveal">
+          <span class="eyebrow">O KANCELARIJI</span>
+          <h2 class="section__title">Temelj pravne izvesnosti u složenom poslovnom okruženju</h2>
+          <p class="section__lead">
+            Advokatska kancelarija <strong>Jovanović &amp; Partneri</strong> osnovana je sa jasnom vizijom: spajanje dubokog poznavanja domaćeg i međunarodnog zakonodavstva sa pragmatičnim poslovnim pristupom.
+          </p>
+          <p class="about__text">
+            Naš rad počiva na temeljitosti pripreme, proaktivnom upravljanju rizicima i dugoročnom partnerstvu sa klijentima. Svakom predmetu pristupamo analitički, pružajući jasna, primenjiva i pravno besprekorna rešenja.
+          </p>
+
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-item__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3 class="value-item__title">Integritet</h3>
+                <p class="value-item__desc">Beskompromisno poštovanje profesionalne etike i vladavine prava.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-item__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3 class="value-item__title">Posvećenost</h3>
+                <p class="value-item__desc">Strateški fokus i potpuna predanost ciljevima svakog klijenta.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-item__icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <div>
+                <h3 class="value-item__title">Diskrecija</h3>
+                <p class="value-item__desc">Apsolutna poverljivost informacija i zaštita poslovnih interesa.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OBLASTI PRAVA -->
+    <section id="oblasti-prava" class="section section--light practice">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">EKSPERTIZA</span>
+          <h2 class="section__title">Oblasti prava</h2>
+          <p class="section__subtitle">Sveobuhvatna pravna podrška prilagođena specifičnim zahtevima savremenog poslovanja i zaštiti prava pojedinaca.</p>
+        </div>
+
+        <div class="practice__grid">
+          <!-- 1 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3 class="practice-card__title">Korporativno pravo</h3>
+            <p class="practice-card__desc">Osnivanje privrednih društava, M&amp;A transakcije, statusne promene, korporativno upravljanje i due diligence analize.</p>
+          </article>
+
+          <!-- 2 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="practice-card__title">Radno pravo</h3>
+            <p class="practice-card__desc">Izrada pravilnika o radu, menadžerskih ugovora, restrukturiranje zaposlenih i zastupanje u radnim sporovima.</p>
+          </article>
+
+          <!-- 3 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3 class="practice-card__title">Nekretnine i izgradnja</h3>
+            <p class="practice-card__desc">Provera vlasničkog statusa, kupoprodajni ugovori, investicioni projekti, zakup poslovnog prostora i upis prava u katastar.</p>
+          </article>
+
+          <!-- 4 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3 class="practice-card__title">Ugovorno pravo</h3>
+            <p class="practice-card__desc">Sastavljanje, revizija i pregovaranje složenih privrednih ugovora, franšizing, distribucija i obezbeđenje potraživanja.</p>
+          </article>
+
+          <!-- 5 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-2 7h4l-2-7Z"/><path d="m19 7-2 7h4l-2-7Z"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+            </div>
+            <h3 class="practice-card__title">Krivično pravo (Privredni kriminal)</h3>
+            <p class="practice-card__desc">Odbrana i zastupanje u postupcima iz oblasti privrednog kriminala, poreskih delikata i korporativne usklađenosti.</p>
+          </article>
+
+          <!-- 6 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="practice-card__title">Porodično i nasledno pravo</h3>
+            <p class="practice-card__desc">Diskretno savetovanje u imovinskim odnosima supružnika, ostavinskim postupcima, sastavljanju testamenata i medijaciji.</p>
+          </article>
+
+          <!-- 7 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="practice-card__title">Imigraciono pravo</h3>
+            <p class="practice-card__desc">Boravišne i radne dozvole za strane državljane, relokacija menadžmenta i regulisanje statusnih pitanja stranih investitora.</p>
+          </article>
+
+          <!-- 8 -->
+          <article class="practice-card reveal">
+            <div class="practice-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="practice-card__title">Zaštita podataka (GDPR)</h3>
+            <p class="practice-card__desc">Usklađivanje poslovanja sa ZZPL i GDPR regulativom, izrada politika privatnosti, DPIA procena i zastupanje pred Poverenikom.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TIM ADVOKATA -->
+    <section id="tim" class="section team">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">NAŠ TIM</span>
+          <h2 class="section__title">Partneri i advokati</h2>
+          <p class="section__subtitle">Iskusni pravni stručnjaci posvećeni strateškom zastupanju i zaštiti interesa klijenata.</p>
+        </div>
+
+        <div class="team__grid">
+          <!-- Partner 1 -->
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80"
+                alt="Aleksandar Jovanović - Osnivač i stariji partner"
+                loading="lazy"
+                class="team-card__img"
+              >
+              <div class="team-card__overlay">
+                <p class="team-card__bio">Preko 25 godina iskustva u korporativnom pravu, M&amp;A transakcijama i međunarodnim arbitražama.</p>
+                <a href="#kontakt" class="team-card__social" aria-label="LinkedIn profil Aleksandar Jovanović (Demo)">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Aleksandar Jovanović</h3>
+              <span class="team-card__role">Osnivač i stariji partner</span>
+            </div>
+          </article>
+
+          <!-- Partner 2 -->
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80"
+                alt="Jelena Kovačević - Partner, Pravo nekretnina"
+                loading="lazy"
+                class="team-card__img"
+              >
+              <div class="team-card__overlay">
+                <p class="team-card__bio">Specijalista za investicione projekte, pravo nekretnina, građevinsko pravo i finansiranje projekata.</p>
+                <a href="#kontakt" class="team-card__social" aria-label="LinkedIn profil Jelena Kovačević (Demo)">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Jelena Kovačević</h3>
+              <span class="team-card__role">Partner • Nekretnine i investicije</span>
+            </div>
+          </article>
+
+          <!-- Partner 3 -->
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80"
+                alt="Marko Petrović - Partner, Parnice i privredno pravo"
+                loading="lazy"
+                class="team-card__img"
+              >
+              <div class="team-card__overlay">
+                <p class="team-card__bio">Vodi odeljenje za rešavanje sporova, privredne parnice i odbranu u složenim postupcima privrednog kriminala.</p>
+                <a href="#kontakt" class="team-card__social" aria-label="LinkedIn profil Marko Petrović (Demo)">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Marko Petrović</h3>
+              <span class="team-card__role">Partner • Sporovi i krivično pravo</span>
+            </div>
+          </article>
+
+          <!-- Partner 4 -->
+          <article class="team-card reveal">
+            <div class="team-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80"
+                alt="Milica Nikolić - Stariji advokat, Radno i IT pravo"
+                loading="lazy"
+                class="team-card__img"
+              >
+              <div class="team-card__overlay">
+                <p class="team-card__bio">Savetuje tehnološke kompanije u oblasti radnog prava, intelektualne svojine i zaštite podataka o ličnosti.</p>
+                <a href="#kontakt" class="team-card__social" aria-label="LinkedIn profil Milica Nikolić (Demo)">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="team-card__info">
+              <h3 class="team-card__name">Milica Nikolić</h3>
+              <span class="team-card__role">Stariji advokat • Radno i GDPR pravo</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. REFERENCE / CASE STUDIES -->
+    <section id="reference" class="section section--navy cases">
+      <div class="container">
+        <div class="section__header section__header--light reveal">
+          <span class="eyebrow">ODABRANI PREDMETI</span>
+          <h2 class="section__title">Reference i studije slučaja</h2>
+          <p class="section__subtitle">Pristup zasnovan na rezultatima u najzahtevnijim pravnim i poslovnim transakcijama.</p>
+          <p class="illustrative-note illustrative-note--light">Napomena: Primeri su ilustrativni i služe prikazu dizajna.</p>
+        </div>
+
+        <div class="cases__grid">
+          <article class="case-card reveal">
+            <span class="case-card__tag">KORPORATIVNO PRAVO • M&amp;A</span>
+            <h3 class="case-card__title">Prekogranična akvizicija u IT i telekomunikacionom sektoru</h3>
+            <p class="case-card__desc">Kompletan pravni due diligence, strukturiranje transakcije i pregovaranje ugovora o prenosu udela za regionalnog tehnološkog lidera.</p>
+            <div class="case-card__result">
+              <strong>Rezultat:</strong> Uspešno zaključena transakcija vredna 14,5 miliona EUR u roku od 60 dana bez regulatornih zastoja.
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <span class="case-card__tag">NEKRETNINE I IZGRADNJA</span>
+            <h3 class="case-card__title">Pravna podrška razvoju poslovno-komercijalnog kompleksa</h3>
+            <p class="case-card__desc">Rešavanje imovinsko-pravnih odnosa, ugovori o građenju po FIDIC standardima i dugoročni zakupi sa međunarodnim zakupcima.</p>
+            <div class="case-card__result">
+              <strong>Rezultat:</strong> Uredno pribavljene sve dozvole i potpisano 18 komercijalnih ugovora pre završetka izgradnje.
+            </div>
+          </article>
+
+          <article class="case-card reveal">
+            <span class="case-card__tag">PRIVREDNI SPOROVI</span>
+            <h3 class="case-card__title">Zastupanje u sporu povodom raskida ugovora o distribuciji</h3>
+            <p class="case-card__desc">Odbrana domaćeg distributera od neosnovanog zahteva za naknadu štete i podnošenje protivtužbe za neisplaćene bonuse.</p>
+            <div class="case-card__result">
+              <strong>Rezultat:</strong> Odbijen tužbeni zahtev u celosti i postignuto poravnanje u korist našeg klijenta.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TESTIMONIALS SLIDER -->
+    <section class="section testimonials" aria-label="Utisci klijenata">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">POVERENJE KLIJENATA</span>
+          <h2 class="section__title">Reč naših klijenata</h2>
+          <p class="illustrative-note">* Prikazani citati su ilustrativni primeri za potrebe portfolio prezentacije.</p>
+        </div>
+
+        <div class="slider reveal" id="testimonial-slider">
+          <div class="slider__track">
+            <blockquote class="slide is-active">
+              <p class="slide__quote">„Strateška preciznost i brzina reakcije tima Jovanović &amp; Partneri omogućili su nam da bezbedno sprovedemo složeno restrukturiranje kompanije. Njihov pravni savet uvek uzima u obzir širu poslovnu sliku.”</p>
+              <footer class="slide__author">
+                <strong>Nikola Radulović</strong>
+                <span>Generalni direktor, TechCore Adriatics (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="slide">
+              <p class="slide__quote">„Izuzetna posvećenost detaljima i besprekorna diskrecija. Tokom višegodišnje saradnje na projektima izgradnje, svaki ugovor i dozvola bili su pravno zaštićeni do najsitnijeg detalja.”</p>
+              <footer class="slide__author">
+                <strong>Ivana Đorđević</strong>
+                <span>Direktor razvoja, Meridian Invest Group (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="slide">
+              <p class="slide__quote">„U izuzetno osetljivom privrednom sporu pokazali su smirenost, vrhunsku pripremljenost i autoritet u sudnici. Osećali smo potpunu sigurnost u svakoj fazi postupka.”</p>
+              <footer class="slide__author">
+                <strong>Dragan Stanković</strong>
+                <span>Član upravnog odbora, Dunav Logistika (Ilustrativni primer)</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="slider__controls">
+            <button type="button" class="slider__btn" id="prev-slide" aria-label="Prethodni citat">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="slider__dots" role="tablist" aria-label="Izbor citata">
+              <button type="button" class="slider__dot is-active" data-slide="0" aria-label="Citat 1"></button>
+              <button type="button" class="slider__dot" data-slide="1" aria-label="Citat 2"></button>
+              <button type="button" class="slider__dot" data-slide="2" aria-label="Citat 3"></button>
+            </div>
+            <button type="button" class="slider__btn" id="next-slide" aria-label="Sledeći citat">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. BLOG / NOVOSTI -->
+    <section id="blog" class="section section--light blog">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">PRAVNI UVIDI</span>
+          <h2 class="section__title">Aktuelnosti i analize</h2>
+          <p class="section__subtitle">Stručni osvrti naših advokata na izmene propisa i aktuelnu sudsku praksu.</p>
+        </div>
+
+        <div class="blog__grid">
+          <article class="blog-card reveal">
+            <div class="blog-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80"
+                alt="Potpisivanje korporativnog ugovora"
+                loading="lazy"
+              >
+            </div>
+            <div class="blog-card__body">
+              <time datetime="2026-11-18" class="blog-card__date">18. novembar 2026.</time>
+              <h3 class="blog-card__title">Ključne klauzule zaštite kapitala u ugovorima o pristupanju novog investitora</h3>
+              <p class="blog-card__excerpt">Pregled najvažnijih mehanizama poput tag-along, drag-along i anti-dilution klauzula u savremenoj korporativnoj praksi.</p>
+              <a href="#kontakt" class="blog-card__link">Pročitaj više <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal">
+            <div class="blog-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
+                alt="Poslovno savetovanje i usklađenost poslovanja"
+                loading="lazy"
+              >
+            </div>
+            <div class="blog-card__body">
+              <time datetime="2026-10-29" class="blog-card__date">29. oktobar 2026.</time>
+              <h3 class="blog-card__title">Obaveze poslodavaca prilikom uvođenja rada na daljinu i hibridnog modela</h3>
+              <p class="blog-card__excerpt">Kako pravilno regulisati bezbednost na radu, naknadu troškova i zaštitu poslovne tajne van prostorija poslodavca.</p>
+              <a href="#kontakt" class="blog-card__link">Pročitaj više <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal">
+            <div class="blog-card__media">
+              <img
+                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                alt="Moderna poslovna zgrada i nekretnine"
+                loading="lazy"
+              >
+            </div>
+            <div class="blog-card__body">
+              <time datetime="2026-10-05" class="blog-card__date">05. oktobar 2026.</time>
+              <h3 class="blog-card__title">Dubinska pravna analiza (Due Diligence) pre kupovine komercijalnih nepokretnosti</h3>
+              <p class="blog-card__excerpt">Šta sve obuhvata detaljna provera tereta, zabeležbi, urbanističkih uslova i prethodnih osnova sticanja svojine.</p>
+              <a href="#kontakt" class="blog-card__link">Pročitaj više <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FAQ ACCORDION -->
+    <section class="section faq">
+      <div class="container faq__container">
+        <div class="section__header reveal">
+          <span class="eyebrow">ČESTA PITANJA</span>
+          <h2 class="section__title">Informacije pre prvih konsultacija</h2>
+        </div>
+
+        <div class="accordion reveal" id="faq-accordion">
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Kako izgleda proces zakazivanja i održavanja prvih konsultacija?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Konsultacije možete zakazati putem kontakt forme na sajtu, telefonom ili elektronskom poštom. Sastanak se održava u prostorijama naše kancelarije ili putem zaštićene video-konferencije, uz prethodno potpisivanje izjave o poverljivosti na zahtev klijenta.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Koju dokumentaciju je potrebno pripremiti pre sastanka?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Preporučujemo da pripremite hronološki pregled ključnih činjenica, relevantne ugovore, rešenja ili dopise druge strane. Na osnovu uvida u dokumentaciju, naš tim daje preliminarnu pravnu ocenu i predlog daljih koraka.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Na koji način se obračunavaju advokatske usluge?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Visina nagrade za rad određuje se transparentno, u skladu sa Advokatskom tarifom ili posebnim pisanim sporazumom sa klijentom — po utrošenom satu, paušalno za kontinuirano mesečno savetovanje ili po pojedinačnoj pravnoj radnji.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Da li kancelarija pruža usluge kontinuiranog korporativnog savetovanja (retainer)?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Da. Za privredna društva nudimo modele mesečnog pravnog praćenja koji uključuju svakodnevnu reviziju ugovora, podršku iz oblasti radnog prava, usklađenost sa propisima i prioritetno zastupanje.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Da li zastupate klijente na teritoriji cele Srbije i u međunarodnim poslovima?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Naši advokati zastupaju klijente pred svim sudovima i državnim organima na teritoriji Republike Srbije, a kroz mrežu partnerskih kancelarija pružamo podršku i u prekograničnim transakcijama u regionu i EU.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Kako je zagarantovana tajnost podataka koje podelim sa kancelarijom?</span>
+              <span class="accordion__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Sve informacije i dokumenta koja klijent poveri advokatu predstavljaju advokatsku tajnu zaštićenu Zakonom o advokaturi i Kodeksom profesionalne etike advokata, bez vremenskog ograničenja.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. KONTAKT -->
+    <section id="kontakt" class="section section--light contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">KONTAKT</span>
+          <h2 class="section__title">Zakažite pravne konsultacije</h2>
+          <p class="section__subtitle">Obratite nam se sa poverenjem. Odgovaramo na sve upite u roku od jednog radnog dana.</p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Forma -->
+          <div class="contact-form-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="c-name">Ime i prezime / Naziv kompanije *</label>
+                <input type="text" id="c-name" name="name" required placeholder="Npr. Petar Petrović">
+                <span class="form-error" id="err-c-name"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="c-email">Email adresa *</label>
+                  <input type="email" id="c-email" name="email" required placeholder="ime@kompanija.rs">
+                  <span class="form-error" id="err-c-email"></span>
+                </div>
+                <div class="form-group">
+                  <label for="c-phone">Kontakt telefon *</label>
+                  <input type="tel" id="c-phone" name="phone" required placeholder="+381 60 000 0000">
+                  <span class="form-error" id="err-c-phone"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="c-area">Oblast prava *</label>
+                <select id="c-area" name="area" required>
+                  <option value="">Izaberite oblast prava...</option>
+                  <option value="korporativno">Korporativno pravo</option>
+                  <option value="radno">Radno pravo</option>
+                  <option value="nekretnine">Nekretnine i izgradnja</option>
+                  <option value="ugovori">Ugovorno pravo</option>
+                  <option value="krivicno">Krivično pravo</option>
+                  <option value="porodicno">Porodično i nasledno pravo</option>
+                  <option value="imigracija">Imigraciono pravo</option>
+                  <option value="gdpr">Zaštita podataka (GDPR)</option>
+                </select>
+                <span class="form-error" id="err-c-area"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="c-message">Kratak opis predmeta ili pitanja *</label>
+                <textarea id="c-message" name="message" rows="4" required placeholder="Opišite ukratko prirodu Vašeg upita..."></textarea>
+                <span class="form-error" id="err-c-message"></span>
+              </div>
+
+              <p class="form-demo-notice">
+                Ovo je demo forma — podaci se ne šalju nigde i ne predstavljaju pravni savet.
+              </p>
+
+              <button type="submit" class="btn btn--navy btn--full">Pošalji upit</button>
+
+              <div class="form-success" id="contact-success" role="status" aria-live="polite" hidden>
+                <strong>Demo potvrda:</strong> Vaša poruka je uspešno validirana u okviru demo prikaza. Podaci nisu nigde poslati niti sačuvani.
+              </div>
+            </form>
+          </div>
+
+          <!-- Informacije + Mapa -->
+          <div class="contact-info reveal">
+            <div class="contact-info__card">
+              <h3>Sedište kancelarije</h3>
+              <ul class="contact-info__list">
+                <li>
+                  <strong>Adresa:</strong>
+                  <span>Kralja Milana 22, IV sprat, 11000 Beograd (Ilustrativna lokacija)</span>
+                </li>
+                <li>
+                  <strong>Telefon:</strong>
+                  <span>+381 11 555 0192</span>
+                </li>
+                <li>
+                  <strong>Email:</strong>
+                  <span>kontakt@jovanovic-demo.example</span>
+                </li>
+                <li>
+                  <strong>Radno vreme:</strong>
+                  <span>Ponedeljak – Petak: 08:30 – 18:00</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-map" aria-label="Ilustrativna mapa lokacije u Beogradu">
+              <iframe
+                title="Mapa lokacije - Beograd centar (Demo)"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.4565%2C44.8065%2C20.4685%2C44.8125&amp;layer=mapnik&amp;marker=44.8095%2C20.4625"
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Istaknut DEMO Disclaimer -->
+      <div class="footer__disclaimer" role="note">
+        <strong>VAŽNA NAPOMENA (DEMO PORTFOLIJA):</strong> Ovaj sajt je izrađen isključivo u svrhu prikaza dizajnerskog rada. Svi podaci, imena, reference i slike su ilustrativni i ne predstavljaju stvarnu advokatsku kancelariju. Sadržaj sajta ne predstavlja pravni savet.
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#pocetna" class="logo logo--light">
+            <span class="logo__main">JOVANOVIĆ <span class="logo__amp">&amp;</span> PARTNERI</span>
+            <span class="logo__sub">ADVOKATSKA KANCELARIJA</span>
+          </a>
+          <p class="footer__desc">
+            Korporativno i privredno pravo, zastupanje u složenim sporovima i strateško pravno savetovanje po najvišim međunarodnim standardima.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Navigacija</h4>
+          <ul>
+            <li><a href="#pocetna">Početna</a></li>
+            <li><a href="#o-nama">O nama</a></li>
+            <li><a href="#oblasti-prava">Oblasti prava</a></li>
+            <li><a href="#tim">Tim advokata</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Informacije</h4>
+          <ul>
+            <li><a href="#reference">Reference</a></li>
+            <li><a href="#blog">Pravni uvidi</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a href="#" class="open-modal-btn">Zakaži konsultacije</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Povežite se</h4>
+          <p class="footer__contact-line">Kralja Milana 22, Beograd</p>
+          <p class="footer__contact-line">+381 11 555 0192</p>
+          <div class="footer__socials">
+            <a href="#kontakt" aria-label="LinkedIn (Demo link)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="mailto:kontakt@jovanovic-demo.example" aria-label="Pošalji email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Jovanović &amp; Partneri — Demo Portfolio Dizajnera. Sva prava zadržana.</p>
+        <p>Prikaz rada • Nije zvanična pravna prezentacija</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL ZA ZAKAZIVANJE KONSULTACIJA -->
+  <div id="consultation-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="close-modal-btn" aria-label="Zatvori prozor">&times;</button>
+      <span class="eyebrow">BRZO ZAKAZIVANJE</span>
+      <h2 id="modal-title" class="modal__title">Zakažite konsultacije</h2>
+      <p class="modal__subtitle">Izaberite željeni termin i oblast prava. Naš tim će potvrditi sastanak.</p>
+
+      <form id="modal-form" novalidate>
+        <div class="form-group">
+          <label for="m-name">Ime i prezime *</label>
+          <input type="text" id="m-name" required placeholder="Vaše ime i prezime">
+          <span class="form-error" id="err-m-name"></span>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="m-email">Email *</label>
+            <input type="email" id="m-email" required placeholder="ime@primer.rs">
+            <span class="form-error" id="err-m-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="m-date">Željeni datum *</label>
+            <input type="date" id="m-date" required>
+            <span class="form-error" id="err-m-date"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="m-area">Oblast prava *</label>
+          <select id="m-area" required>
+            <option value="">Izaberite oblast...</option>
+            <option value="korporativno">Korporativno pravo</option>
+            <option value="radno">Radno pravo</option>
+            <option value="nekretnine">Nekretnine i izgradnja</option>
+            <option value="ugovori">Ugovorno pravo</option>
+            <option value="krivicno">Krivično pravo</option>
+            <option value="ostalo">Ostale pravne oblasti</option>
+          </select>
+          <span class="form-error" id="err-m-area"></span>
+        </div>
+
+        <p class="form-demo-notice">
+          Ovo je demo forma — podaci se ne šalju nigde i ne predstavljaju pravni savet.
+        </p>
+
+        <button type="submit" class="btn btn--gold btn--full">Potvrdi demo zahtev</button>
+
+        <div class="form-success" id="modal-success" role="status" aria-live="polite" hidden>
+          <strong>Demo potvrda:</strong> Zahtev za konsultacije je uspešno simuliran. Podaci nisu sačuvani niti poslati.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- BACK TO TOP DUGME -->
+  <button id="back-to-top" class="back-to-top" aria-label="Povratak na vrh stranice" title="Na vrh">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- 14. FIXED DEMO PORTFOLIO BADGE -->
+  <div class="demo-badge" aria-label="Oznaka demo portfolija">
+    <span class="demo-badge__dot" aria-hidden="true"></span>
+    DEMO &bull; Portfolio
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
